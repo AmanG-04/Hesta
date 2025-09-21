@@ -139,8 +139,8 @@ const updateDoctor = async (req, res, next) => {
       });
     }
 
-    // Update doctor
-    const doctor = await prisma.doctor.update({
+    // Update doctor AND store the updated result in a new variable
+    const updatedDoctor = await prisma.doctor.update({
       where: { id: parseInt(id) },
       data: {
         ...(name && { name }),
@@ -155,7 +155,8 @@ const updateDoctor = async (req, res, next) => {
     res.status(200).json({
       success: true,
       message: 'Doctor updated successfully.',
-      data: doctor,
+      // Return the NEW, updated data
+      data: updatedDoctor,
     });
   } catch (error) {
     next(error);

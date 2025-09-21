@@ -1,16 +1,4 @@
 # Healthcare Backend API
-
-A comprehensive healthcare backend system built with Node.js, Express.js, Prisma, and PostgreSQL. This API provides user authentication and manages patients, doctors, and their relationships securely.
-
-## 🚀 Features
-
-- **User Authentication**: JWT-based authentication with bcrypt password hashing
-- **Patient Management**: Full CRUD operations for patient records
-- **Doctor Management**: Complete doctor profile management
-- **Patient-Doctor Mapping**: Assign and manage doctor-patient relationships
-- **Security**: Helmet, CORS, and rate limiting implemented
-- **Database**: PostgreSQL with Prisma ORM for type-safe database operations
-
 ## 📋 Prerequisites
 
 Before running this application, make sure you have:
@@ -56,16 +44,6 @@ Before running this application, make sure you have:
    # Production mode
    npm start
    ```
-
-## 🛠️ Available Scripts
-
-- `npm start` - Start the production server
-- `npm run dev` - Start development server with nodemon
-- `npm run db:generate` - Generate Prisma client
-- `npm run db:push` - Push database schema changes
-- `npm run db:studio` - Open Prisma Studio (database GUI)
-- `npm run db:reset` - Reset database (⚠️ This will delete all data)
-
 ## 📚 API Endpoints
 
 ### Authentication APIs
@@ -200,15 +178,6 @@ All errors return in the format:
   "details": "Additional error details (if applicable)"
 }
 ```
-
-## 🧪 Testing
-
-You can test all endpoints using:
-- **Postman**: Import the provided collection (if available)
-- **curl**: Command-line testing
-- **Thunder Client**: VS Code extension
-- **Insomnia**: API client
-
 ## 📦 Dependencies
 
 ### Production Dependencies
@@ -226,23 +195,3 @@ You can test all endpoints using:
 - `prisma` - Database toolkit
 - `@types/bcryptjs` - TypeScript types
 - `@types/jsonwebtoken` - TypeScript types
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## 📄 License
-
-This project is licensed under the ISC License.
-
-## 📞 Support
-
-For support or questions, please contact the development team or create an issue in the repository.
-
----
-
-**Healthcare Backend API v1.0.0** - Built with ❤️ for secure healthcare data management
